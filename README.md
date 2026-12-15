@@ -34,13 +34,13 @@ Demand forecasting for Kazakhstan Temir Zholy, built during my ML internship.
 
 `Python` `pandas` `CatBoost` `LightGBM` `Optuna` `SHAP`
 
-### [CareerFlow](https://github.com/danialyermekov/careerflow) · team project, live at [careerflow.live](https://careerflow.live)
+### [CareerFlow](https://github.com/danialyermekov/careerflow) · team project
 
 Career guidance web app for IT students: ranks seven IT careers, shows skill gaps and builds a learning roadmap.
 
 - Recommendation score combining a CatBoost profile classifier, TF-IDF skill matching and job-market demand signals
 - SHAP explanations of the ranking, course recommendations with filters
-- FastAPI + React, Supabase PostgreSQL and OAuth, Docker, deployed to Azure Container Apps with GitHub Actions
+- FastAPI + React, Supabase PostgreSQL and OAuth, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
 - Team of four; I am the main contributor to the codebase
 
 `Python` `CatBoost` `LightGBM` `scikit-learn` `SHAP` `FastAPI` `React` `PostgreSQL` `Docker` `Azure`
