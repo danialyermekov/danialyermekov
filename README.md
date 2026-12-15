@@ -6,9 +6,7 @@ I work on classic machine learning for tabular data: careful validation, leakage
 feature engineering, gradient boosting, and taking a model from a notebook to a tested service.
 Open to **Junior Data Scientist / ML Engineer** roles.
 
-[LinkedIn](https://www.linkedin.com/in/danial-yermekov) · [yermekovdanial@gmail.com](mailto:yermekovdanial@gmail.com) · [Telegram @danialermekov](https://t.me/danialermekov)
-
-<!-- TODO: add a link to the CV (PDF) -->
+[LinkedIn](https://www.linkedin.com/in/danial-yermekov) · [yermekovdanial@gmail.com](mailto:yermekovdanial@gmail.com) · [Telegram @danialermekov](https://t.me/danialermekov) · [CV](https://drive.google.com/drive/folders/1MLZvUa3ReQ9LJRaQ0AGPLE4LuZTEkYy3?usp=sharing)
 
 ## Featured Projects
 
