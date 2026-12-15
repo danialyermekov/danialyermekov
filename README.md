@@ -6,7 +6,7 @@ I work on classic machine learning for tabular data: careful validation, leakage
 feature engineering, gradient boosting, and taking a model from a notebook to a tested service.
 Open to **Junior Data Scientist / ML Engineer** roles.
 
-<!-- TODO: add contacts: LinkedIn, email, link to CV -->
+[LinkedIn](https://www.linkedin.com/in/danial-yermekov) · [yermekovdanial@gmail.com](mailto:yermekovdanial@gmail.com) · [Telegram @danialermekov](https://t.me/danialermekov) · [CV](https://drive.google.com/drive/folders/1MLZvUa3ReQ9LJRaQ0AGPLE4LuZTEkYy3?usp=sharing)
 
 ## Featured Projects
 
@@ -40,8 +40,8 @@ Career guidance web app for IT students: ranks seven IT careers, shows skill gap
 
 - Recommendation score combining a CatBoost profile classifier, TF-IDF skill matching and job-market demand signals
 - SHAP explanations of the ranking, course recommendations with filters
-- FastAPI + React, Supabase PostgreSQL and OAuth, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
-- Team of four; I am the main contributor to the codebase
+- FastAPI backend with Supabase PostgreSQL and OAuth, React frontend, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
+- Team of three; I owned the ML and the backend
 
 `Python` `CatBoost` `LightGBM` `scikit-learn` `SHAP` `FastAPI` `React` `PostgreSQL` `Docker` `Azure`
 
