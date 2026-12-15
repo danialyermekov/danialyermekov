@@ -1,63 +1,64 @@
 # Danial Yermekov
 
-**Data Scientist | ML Engineer** based in Astana, Kazakhstan.
+**Junior Data Scientist / ML Engineer** · Astana, Kazakhstan
 
-I focus on applied machine learning, especially tabular data, classification and end-to-end ML workflows.  
-Currently looking for a **Junior ML Engineer / Data Scientist** role.
+I work on classic machine learning for tabular data: careful validation, leakage control,
+feature engineering, gradient boosting, and taking a model from a notebook to a tested service.
+Open to **Junior Data Scientist / ML Engineer** roles.
+
+<!-- TODO: add contacts: LinkedIn, email, link to CV -->
 
 ## Featured Projects
 
 ### [Home Credit Default Risk](https://github.com/danialyermekov/home-credit-default-risk)
 
-Credit risk prediction using application and historical credit data.
+Credit default prediction on 307K loan applications and six related history tables.
 
-- Built CatBoost-based classification models and multi-table feature engineering pipelines
-- Reached **0.793 ROC-AUC OOF** and **0.791 Private Leaderboard ROC-AUC**
-- Ran structured feature experiments and model comparison
-- Used SHAP for model interpretation and Optuna for hyperparameter optimization
-- Current focus: inference pipeline, API and deployment layer
+- Multi-table feature engineering, accepted or rejected one experiment at a time on 5-fold CV
+- Frozen 15% holdout that stayed unread during feature work and tuning
+- CatBoost + LightGBM + XGBoost ensemble: **0.793 ROC-AUC on holdout**, **0.791 on Kaggle private LB**
+- SHAP-based feature pruning, Optuna tuning
+- Serving layer: offline feature materialization into PostgreSQL, FastAPI prediction service, Docker, CI
 
-**Stack:** `Python` `pandas` `scikit-learn` `CatBoost` `LightGBM` `Optuna` `MLflow` `SHAP` `FastAPI` `PostgreSQL` `Docker`
+`Python` `pandas` `CatBoost` `LightGBM` `XGBoost` `Optuna` `SHAP` `MLflow` `FastAPI` `PostgreSQL` `Docker`
 
----
+### [Railway Ticket Demand Forecast](https://github.com/danialyermekov/railway-ticket-forecast) · KTZ internship
 
-### [ Kazakhstan Temir Zholy ML Internship](https://github.com/danialyermekov/railway-ticket-forecast)
+Demand forecasting for Kazakhstan Temir Zholy, built during my ML internship.
 
-Machine learning project completed during my internship at Kazakhstan Temir Zholy.
+- ~6.2M raw records; separate direct forecasts 3, 10 and 30 days ahead
+- Time-based train / validation / test split, compared against lag and moving-average baselines
+- Lag, calendar, holiday, route geography and historical weather features
+- CatBoost with SHAP-based feature selection: **WAPE 0.36–0.40, about 21% lower than the best naive baseline**
+- Error analysis by demand level, route and date
 
-- Worked with a dataset of approximately **6 million records**
-- Trained and evaluated CatBoost and LightGBM models
-- Used Optuna for hyperparameter optimization
-- Applied SHAP for model interpretation
-- Tracked experiments with MLflow
+`Python` `pandas` `CatBoost` `LightGBM` `Optuna` `SHAP`
 
-**Stack:** `Python` `pandas` `CatBoost` `LightGBM` `Optuna` `MLflow` `SHAP`
+### [CareerFlow](https://github.com/danialyermekov/careerflow) · team project
 
----
+Career guidance web app for IT students: ranks seven IT careers, shows skill gaps and builds a learning roadmap.
 
-### [CareerFlow](https://github.com/danialyermekov/careerflow)
+- Recommendation score combining a CatBoost profile classifier, TF-IDF skill matching and job-market demand signals
+- SHAP explanations of the ranking, course recommendations with filters
+- FastAPI + React, Supabase PostgreSQL and OAuth, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
+- Team of four; I am the main contributor to the codebase
 
-An end-to-end ML-powered career guidance platform that helps IT students explore career paths and build personalized learning roadmaps.
+`Python` `CatBoost` `LightGBM` `scikit-learn` `SHAP` `FastAPI` `React` `PostgreSQL` `Docker` `Azure`
 
-- Developed a recommendation pipeline combining **CatBoost** classification, **TF-IDF** skill matching and **LightGBM** models trained on historical job-market data
-- Implemented weighted career ranking across **7 IT professions**, skill-gap analysis and SHAP-based explanations
-- Built personalized learning roadmaps with course recommendations, filtering and progress tracking
-- Integrated **Claude and Gemini AI advisors**, including a limited free Gemini preview
-- Added Google/GitHub OAuth authentication and persistent recommendation history using **Supabase PostgreSQL**
-- Built and deployed the application using **FastAPI, React, Docker and Azure Container Apps**, with automated CI through GitHub Actions
+### [xG Prediction](https://github.com/danialyermekov/xg-prediction) · in progress
 
-**Stack:** `Python` `CatBoost` `LightGBM` `scikit-learn` `TF-IDF` `SHAP` `FastAPI` `React` `PostgreSQL` `Supabase` `Docker` `Azure` `GitHub Actions`
+Expected-goals model on 45,869 shots from Wyscout open event data.
 
-## Tech Stack
+- Chronological CV with match-level blocks and a held-out final block
+- CatBoost model judged by log loss, Brier score and ROC-AUC, with each feature group added as a separate experiment
+- FastAPI inference service, pytest, mypy strict, ruff and pre-commit, MLflow tracking
 
-**Machine Learning**
+`Python` `CatBoost` `MLflow` `FastAPI` `pytest` `mypy`
 
-`scikit-learn` · `CatBoost` · `LightGBM` · `XGBoost` · `Optuna` · `MLflow` · `SHAP`
+## Skills
 
-**Data**
+**Machine learning:** scikit-learn, CatBoost, LightGBM, XGBoost, Optuna, SHAP, MLflow
 
-`Python` · `SQL` · `pandas` · `NumPy` · `PostgreSQL`
+**Data:** Python, SQL, pandas, NumPy, PostgreSQL
 
-**Engineering**
-
-`FastAPI` · `Docker` · `Git` · `pytest` · `Ruff` · `Pyright` · `GitHub Actions`
+**Engineering:** FastAPI, Docker, Git, GitHub Actions, pytest, mypy, ruff
