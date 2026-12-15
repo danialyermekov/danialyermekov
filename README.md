@@ -42,8 +42,8 @@ Career guidance web app for IT students: ranks seven IT careers, shows skill gap
 
 - Recommendation score combining a CatBoost profile classifier, TF-IDF skill matching and job-market demand signals
 - SHAP explanations of the ranking, course recommendations with filters
-- FastAPI + React, Supabase PostgreSQL and OAuth, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
-- Team of four; I am the main contributor to the codebase
+- FastAPI backend with Supabase PostgreSQL and OAuth, React frontend, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
+- Team of three; I owned the ML and the backend
 
 `Python` `CatBoost` `LightGBM` `scikit-learn` `SHAP` `FastAPI` `React` `PostgreSQL` `Docker` `Azure`
 
