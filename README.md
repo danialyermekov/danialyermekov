@@ -34,16 +34,17 @@ Demand forecasting for Kazakhstan Temir Zholy, built during my ML internship.
 
 `Python` `pandas` `CatBoost` `LightGBM` `Optuna` `SHAP`
 
-### [CareerFlow](https://github.com/danialyermekov/careerflow) · team project
+### [CareerFlow](https://github.com/danialyermekov/careerflow) · [careerflow.live](https://careerflow.live)
 
-Career guidance web app for IT students: ranks seven IT careers, shows skill gaps and builds a learning roadmap.
+Which IT profession fits your skills, measured against vacancies open to Kazakhstan, collected daily.
 
-- Recommendation score combining a CatBoost profile classifier, TF-IDF skill matching and job-market demand signals
-- SHAP explanations of the ranking, course recommendations with filters
-- FastAPI backend with Supabase PostgreSQL and OAuth, React frontend, Docker, CI/CD with GitHub Actions; was deployed to Azure Container Apps
-- Team of three; I owned the ML and the backend
+- Daily GitHub Actions pipeline: tech vacancies from three job boards, profession and skill extraction by rules, 30-day market profiles
+- Ranks 20 professions by skill match and market demand; ranking checked on labelled profiles
+- Learning plan with up to three free courses per skill, refreshed weekly from Stepik, Microsoft Learn, Coursera and a hand-picked list
+- SQL and Python practice in the browser (sql.js, Pyodide); optional AI assistant that answers from the user's results
+- Started as a team project of three (I owned the ML and the backend); the current version replaced the classifier with live vacancy data
 
-`Python` `CatBoost` `LightGBM` `scikit-learn` `SHAP` `FastAPI` `React` `PostgreSQL` `Docker` `Azure`
+`Python` `FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions` `Pyodide`
 
 ### [xG Prediction](https://github.com/danialyermekov/xg-prediction) · in progress
 
