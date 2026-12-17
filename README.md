@@ -22,18 +22,6 @@ Credit default prediction on 307K loan applications and six related history tabl
 
 `Python` `pandas` `CatBoost` `LightGBM` `XGBoost` `Optuna` `SHAP` `MLflow` `FastAPI` `PostgreSQL` `Docker`
 
-### [Railway Ticket Demand Forecast](https://github.com/danialyermekov/railway-ticket-forecast) · KTZ internship
-
-Demand forecasting for Kazakhstan Temir Zholy, built during my ML internship.
-
-- ~6.2M raw records; separate direct forecasts 3, 10 and 30 days ahead
-- Time-based train / validation / test split, compared against lag and moving-average baselines
-- Lag, calendar, holiday, route geography and historical weather features
-- CatBoost with SHAP-based feature selection: **WAPE 0.36–0.40, about 21% lower than the best naive baseline**
-- Error analysis by demand level, route and date
-
-`Python` `pandas` `CatBoost` `LightGBM` `Optuna` `SHAP`
-
 ### [CareerFlow](https://github.com/danialyermekov/careerflow) · [careerflow.live](https://careerflow.live)
 
 Which IT profession fits your skills, measured against vacancies open to Kazakhstan, collected daily.
@@ -45,6 +33,18 @@ Which IT profession fits your skills, measured against vacancies open to Kazakhs
 - Started as a team project of three (I owned the ML and the backend); the current version replaced the classifier with live vacancy data
 
 `Python` `FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions` `Pyodide`
+
+### [Railway Ticket Demand Forecast](https://github.com/danialyermekov/railway-ticket-forecast) · KTZ internship
+
+Demand forecasting for Kazakhstan Temir Zholy, built during my ML internship.
+
+- ~6.2M raw records; separate direct forecasts 3, 10 and 30 days ahead
+- Time-based train / validation / test split, compared against lag and moving-average baselines
+- Lag, calendar, holiday, route geography and historical weather features
+- CatBoost with SHAP-based feature selection: **WAPE 0.36–0.40, about 21% lower than the best naive baseline**
+- Error analysis by demand level, route and date
+
+`Python` `pandas` `CatBoost` `LightGBM` `Optuna` `SHAP`
 
 ### [xG Prediction](https://github.com/danialyermekov/xg-prediction) · in progress
 
